@@ -132,7 +132,11 @@
     },
     {
       "name": "GrievanceSocialProtectionModule",
-      "npm": "@openimis/fe-grievance_social_protection@https://github.com/TASCB/openimis-fe-grievance_social_protection_js#tz-changes"
+      "npm": "@openimis/fe-grievance_social_protection@https://github.com/TASCB/openimis-fe-grievance_social_protection_js.git#tz-changes"
+    },
+    {
+      "name": "PublicWorksProgramsModule",
+      "npm": "@openimis/fe-public_works_programs@file:../openimis-fe-public_works_programs_js"
     },
     {
       "name": "LanguageFrModule",
@@ -156,39 +160,7 @@
     },
     {
       "name": "TASAFPaymentModule",
-      "npm": "@openimis/fe-tasaf-payment@https://github.com/TASCB/openimis-fe-tasaf-payment_js.git#main"
-    },
-    {
-      "name": "TrainingModule",
-      "npm": "@openimis/fe-training@https://github.com/TASCB/openimis-fe-training_js.git#tz-imf"
-    },
-    {
-      "name": "CommunicationsModule",
-      "npm": "@openimis/fe-communications@https://github.com/TASCB/openimis-fe-communications_js.git#tz-imf"
-    },
-    {
-      "name": "CoordinationModule",
-      "npm": "@openimis/fe-coordination@https://github.com/TASCB/openimis-fe-coordination_js.git#tz-imf"
-    },
-    {
-      "name": "AccessRequestModule",
-      "npm": "@openimis/fe-access_request@https://github.com/TASCB/openimis-fe-access_request_js.git#tz-imf"
-    },
-    {
-      "name": "ApprovalModule",
-      "npm": "@openimis/fe-approval@https://github.com/TASCB/openimis-fe-approval_js.git#tz-imf"
-    },
-    {
-      "name": "NotificationsModule",
-      "npm": "@openimis/fe-notifications@https://github.com/TASCB/openimis-fe-notifications_js.git#tz-tst-grd"
-    },
-    {
-      "name": "ReportModule",
-      "npm": "@openimis/fe-report@https://github.com/TASCB/openimis-fe-report_js.git#main"
-    },
-    {
-      "name": "CaseManagementModule",
-      "npm": "@openimis/fe-case_management@https://github.com/TASCB/openimis-fe-case_management_js.git#main"
+      "npm": "@openimis/fe-tasaf-payment@https://github.com/TASCB/openimis-fe-tasaf-payment_js#main"
     }
   ]
 }

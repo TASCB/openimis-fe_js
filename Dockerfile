@@ -19,8 +19,12 @@ RUN npm config set prefix  /usr/local/lib/node_modules
 # Create and set permissions for /app
 RUN mkdir /app
 WORKDIR /app
-COPY ./ /app
+COPY openimis-fe_js/ /app
+COPY openimis-fe-grievance_social_protection_js/ /openimis-fe-grievance_social_protection_js
+COPY openimis-fe-public_works_programs_js/ /openimis-fe-public_works_programs_js
 RUN chown node:node /app -R
+RUN chown node:node /openimis-fe-grievance_social_protection_js -R
+RUN chown node:node /openimis-fe-public_works_programs_js -R
 # Set environment variables
 ARG OPENIMIS_CONF_JSON
 ENV OPENIMIS_CONF_JSON=${OPENIMIS_CONF_JSON}
@@ -42,9 +46,15 @@ ENV npm_config_fetch_retry_maxtimeout=300000
 ENV GIT_HTTP_LOW_SPEED_LIMIT=1000
 ENV GIT_HTTP_LOW_SPEED_TIME=60
 RUN npm config set prefix /home/node/.npm-global
+<<<<<<< Updated upstream
 # npm@latest now resolves to npm 12, which requires Node >=22; this image is Node 20,
 # so pin to npm 11 (the latest line compatible with Node 20.17+). Retry on flaky network.
 RUN for i in 1 2 3 4 5; do npm install -g npm@11 && break || { echo "npm@11 attempt $i failed"; sleep 20; }; done
+=======
+RUN npm install -g npm@11
+RUN cd /openimis-fe-grievance_social_protection_js && npm install --include=dev --legacy-peer-deps && npm run build
+RUN cd /openimis-fe-public_works_programs_js && npm install --include=dev --legacy-peer-deps && npm run build
+>>>>>>> Stashed changes
 RUN npm run load-config
 RUN for i in 1 2 3 4 5; do \
       echo "npm install attempt $i" && \
@@ -56,8 +66,8 @@ RUN npm run build
 FROM nginx:latest
 COPY --from=build-stage /app/build/ /usr/share/nginx/html
 COPY --from=build-stage /etc/ssl/private/ /etc/nginx/ssl/live/host
-COPY ./conf /conf
-COPY ./script/entrypoint.sh /script/entrypoint.sh
+COPY openimis-fe_js/conf /conf
+COPY openimis-fe_js/script/entrypoint.sh /script/entrypoint.sh
 RUN openssl dhparam -out /etc/nginx/dhparam.pem 2048
 RUN chmod a+x /script/entrypoint.sh
 WORKDIR /script
