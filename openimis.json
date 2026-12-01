@@ -135,10 +135,6 @@
       "npm": "@openimis/fe-grievance_social_protection@https://github.com/TASCB/openimis-fe-grievance_social_protection_js.git#tz-changes"
     },
     {
-      "name": "PublicWorksProgramsModule",
-      "npm": "@openimis/fe-public_works_programs@file:../openimis-fe-public_works_programs_js"
-    },
-    {
       "name": "LanguageFrModule",
       "npm": "@openimis/fe-language_fr@https://github.com/openimis/openimis-fe-language_fr_js#release/25.10"
     },
@@ -161,6 +157,10 @@
     {
       "name": "TASAFPaymentModule",
       "npm": "@openimis/fe-tasaf-payment@https://github.com/TASCB/openimis-fe-tasaf-payment_js#main"
+    },
+    {
+      "name": "PublicWorksProgramsModule",
+      "npm": "@openimis/fe-public_works_programs@https://github.com/TASCB/openimis-fe-public_works_programs_js.git#main"
     }
   ]
 }
