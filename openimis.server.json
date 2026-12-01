@@ -189,10 +189,6 @@
     {
       "name": "CaseManagementModule",
       "npm": "@openimis/fe-case_management@https://github.com/TASCB/openimis-fe-case_management_js.git#tz-tst-grd"
-    },
-    {
-      "name": "PublicWorksProgramsModule",
-      "npm": "@openimis/fe-public_works_programs@https://github.com/TASCB/openimis-fe-public_works_programs_js.git#main"
     }
   ]
 }
