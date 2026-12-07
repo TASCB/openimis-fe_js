@@ -51,52 +51,12 @@
       "npm": "@openimis/fe-location@https://github.com/openimis/openimis-fe-location_js#release/25.10"
     },
     {
-      "name": "InsureeModule",
-      "npm": "@openimis/fe-insuree@https://github.com/openimis/openimis-fe-insuree_js#release/25.10"
-    },
-    {
-      "name": "MedicalModule",
-      "npm": "@openimis/fe-medical@https://github.com/openimis/openimis-fe-medical_js#release/25.10"
-    },
-    {
-      "name": "MedicalPriceListModule",
-      "npm": "@openimis/fe-medical_pricelist@https://github.com/openimis/openimis-fe-medical_pricelist_js#release/25.10"
-    },
-    {
-      "name": "ProductModule",
-      "npm": "@openimis/fe-product@https://github.com/openimis/openimis-fe-product_js#release/25.10"
-    },
-    {
-      "name": "PolicyModule",
-      "npm": "@openimis/fe-policy@https://github.com/openimis/openimis-fe-policy_js#release/25.10"
-    },
-    {
-      "name": "PayerModule",
-      "npm": "@openimis/fe-payer@https://github.com/openimis/openimis-fe-payer_js#release/25.10"
-    },
-    {
-      "name": "ContributionModule",
-      "npm": "@openimis/fe-contribution@https://github.com/openimis/openimis-fe-contribution_js#release/25.10"
-    },
-    {
       "name": "PaymentModule",
       "npm": "@openimis/fe-payment@https://github.com/openimis/openimis-fe-payment_js#release/25.10"
     },
     {
-      "name": "ClaimModule",
-      "npm": "@openimis/fe-claim@https://github.com/openimis/openimis-fe-claim_js#release/25.10"
-    },
-    {
-      "name": "ClaimBatchModule",
-      "npm": "@openimis/fe-claim_batch@https://github.com/openimis/openimis-fe-claim_batch_js#release/25.10"
-    },
-    {
       "name": "AdminModule",
       "npm": "@openimis/fe-admin@https://github.com/openimis/openimis-fe-admin_js#release/25.10"
-    },
-    {
-      "name": "ToolsModule",
-      "npm": "@openimis/fe-tools@https://github.com/openimis/openimis-fe-tools_js#release/25.10"
     },
     {
       "name": "ProfileModule",
@@ -119,10 +79,6 @@
       "npm": "@openimis/fe-payment_cycle@https://github.com/openimis/openimis-fe-payment_cycle_js#release/25.10"
     },
     {
-      "name": "ContractModule",
-      "npm": "@openimis/fe-contract@https://github.com/openimis/openimis-fe-contract_js#release/25.10"
-    },
-    {
       "name": "TasksManagementModule",
       "npm": "@openimis/fe-tasks_management@https://github.com/openimis/openimis-fe-tasks_management_js#release/25.10"
     },
@@ -137,10 +93,6 @@
     {
       "name": "LanguageFrModule",
       "npm": "@openimis/fe-language_fr@https://github.com/openimis/openimis-fe-language_fr_js#release/25.10"
-    },
-    {
-      "name": "ClaimSamplingModule",
-      "npm": "@openimis/fe-claim_sampling@https://github.com/openimis/openimis-fe-claim_sampling_js#release/25.10"
     },
     {
       "name": "DeduplicationModule",
